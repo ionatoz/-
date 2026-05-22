@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBTI Test SPA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="logo-area">
+            <img src="logo.png" alt="MBTI 로고" class="logo-image">
+        </h1>
+
+        <nav>
+            <button onclick="showPage('home')">홈</button>
+            <button onclick="showPage('test')">테스트하기</button>
+            <button onclick="showPage('types')">유형소개</button>
+            <button onclick="showPage('profile')">제작자</button>
+        </nav>
+    </header>
+
+    <main id="content"></main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
